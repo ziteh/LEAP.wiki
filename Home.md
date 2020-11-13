@@ -28,6 +28,6 @@
 * STM32 微控制器 IDE：[Atollic TrueSTUDIO](https://atollic.com/truestudio/)
 * 電腦端程式 IDE：[Visual Studio](https://visualstudio.microsoft.com/)
 * 手機端程式 IDE：[Android Studio](https://developer.android.com/studio)
-* 3D 模型建模：[SolidWorks](https://www.solidworks.com/)
+* 3D 模型建模：[SolidWorks 2017](https://www.solidworks.com/)
 * PCB 電路繪製：[KiCad](https://kicad.org/)
 * 文字編輯器：[Visual Studio Code (VS Code)](https://code.visualstudio.com/)
