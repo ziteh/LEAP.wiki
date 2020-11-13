@@ -16,5 +16,5 @@
 |:-----------------------:|:---------------------:|:--------------------------------:|:-------------------------------:|
 |       直流無刷馬達      |      maxon motor      |        EC 90 flat 160 Watt       | Part numbers: 515458 and 607322 |
 | 直流無刷馬達驅動/控制器 |      maxon motor      | 1-Q-EC Amplifier DEC Module 50/5 | Part number: 380200              |
-|        諧波減速機       | Harmonic Drive System |         SHD-25-100-2SH-SP        | 特規定製品                      |
-|    微控制器（開發板）   |   STMicroelectronics  |    STM32F103RB(Nucleo-F103RB)    |                                 |
+|        諧波減速機       | Harmonic Drive System |         SHD-25-100-2SH-SP        | 特規訂製品                      |
+|    微控制器（開發板）   |   STMicroelectronics  |    STM32F103RB (Nucleo-F103RB)    |                                 |
