@@ -25,7 +25,7 @@
 
 ## 軟體工具
 
-* STM32 微控制器 IDE:[Atollic TrueSTUDIO](https://atollic.com/truestudio/)
+* STM32 微控制器 IDE：[Atollic TrueSTUDIO](https://atollic.com/truestudio/)
 * 電腦端程式 IDE：[Visual Studio](https://visualstudio.microsoft.com/)
 * 手機端程式 IDE：[Android Studio](https://developer.android.com/studio)
 * 3D 模型建模：[SolidWorks](https://www.solidworks.com/)
