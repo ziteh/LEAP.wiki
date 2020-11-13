@@ -1,4 +1,4 @@
-![L.E.A.P](https://imgur.com/vyWFKjy)
+![L.E.A.P](https://i.imgur.com/vyWFKjy.png)
 
 # L.E.A.P 輔助性動力輕型外骨骼
 
